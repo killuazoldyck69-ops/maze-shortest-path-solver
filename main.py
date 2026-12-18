@@ -1,10 +1,10 @@
-"""Maze shortest path: flat byte grid + level-by-level BFS.
+"""Maze shortest path: flat byte grid with level-by-level BFS.
 
 Mazes are separated by one empty line. For each, print the fewest
 4-directional moves from S to E, or -1 if unreachable. The grid is
 kept as one bytes object (newlines removed); visited is a bytearray
-so each cell is touched once. Reads /input/<id>.in, writes one
-answer per line to /output/<id>.out.
+so every cell is visited at most once. Reads /input/<id>.in, writes
+one answer per line to /output/<id>.out.
 """
 import os
 from collections import deque
